@@ -483,7 +483,7 @@ ruby > rt, ruby > rp{
   --RS__boxSizingTable:border-box;
 }
 
-a, a span, span a, h1, h2, h3, h4, h5, h6{
+body, a, a span, span a, h1, h2, h3, h4, h5, h6{
   word-wrap:break-word;
 }
 

@@ -309,7 +309,7 @@ You can use it with or without pagination, it should not make any difference.
 Safeguards deal with:
 
 - media sizing (e.g. `img`, `svg`, `audio`, `video`);
-- word wrap for long strings (headings and links);
+- word wrap for long strings in horizontal text, including paragraphs, citations, headings and links;
 - large table’s overflow.
 
 Once again, you can use it with or without pagination, it should not make any difference.
